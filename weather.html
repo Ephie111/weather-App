@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/d8bb3ea651.js" crossorigin="anonymous"></script>
+    <title>Weather App</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+    <div class="weather-container">
+        
+        <div class="app-header">
+            <h1>WeatherSphere</h1>
+            <p>Accurate weather forecasts for any location</p>
+        </div>
+        
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" id="location-input" placeholder="Enter city name (e.g., Lekki, Lagos)">
+                <button id="search-btn">Search</button>
+            </div>
+            <span class="search-error" id="error-text">search not found</span>
+        </div>
+        
+        <div class="error-message" id="error-message"></div>
+        
+        <div class="weather-display" id="weather-display">
+            <div class="weather-icon-container">
+                <img id="weather-icon" class="weather-icon" src="images/sunset.png" alt="Weather Condition">
+            </div>
+            
+            <div class="weather-condition" id="atmosphere">Sunny</div>
+            
+            <div class="temperature">
+               <span id="temperature">24</span><span>°C</span>
+            </div>
+            
+            <div class="location" id="location"></div>
+        
+            <div class="detail-cards">
+                <div class="detail-card">
+                    <i class="fas fa-temperature-high"></i>
+                    <div class="label">FEELS LIKE</div>
+                    <div class="value" id="feels-like">25°C</div>
+                </div>
+            </div>
+        </div>
+    </div>   
+    <script src="weather.js"></script>
+</body>
+</html>
